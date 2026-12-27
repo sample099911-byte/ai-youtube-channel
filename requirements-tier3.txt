@@ -1,0 +1,7 @@
+# OPTIONAL, advanced: the fully-offline "tier 3" fallbacks that have zero
+# external rate limit because they never call out to any service. Get the
+# base pipeline (tiers 1 and 2) working first -- add these once that's
+# solid, as a separate install step in the workflow, so a build issue in
+# these heavier packages can never take down the tiers that already work.
+llama-cpp-python
+piper-tts
