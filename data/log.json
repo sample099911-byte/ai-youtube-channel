@@ -4,5 +4,11 @@
     "status": "failed",
     "topic": "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "error": "[('cloudflare_text', '404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts//ai/run/@cf/meta/llama-3.1-8b-instruct'), ('gemini_text', '403 Client Error: Forbidden for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key='), ('groq_text', '401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions'), ('local_llm_text', \"No local model at /tmp/models/local-model.gguf -- see README 'Tier 3 setup'.\")]"
+  },
+  {
+    "date": "2026-12-28",
+    "status": "failed",
+    "topic": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "error": "[('cloudflare_text', '404 Client Error: Not Found for url: https://api.cloudflare.com/client/v4/accounts//ai/run/@cf/meta/llama-3.1-8b-instruct'), ('gemini_text', '403 Client Error: Forbidden for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key='), ('groq_text', '401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions'), ('local_llm_text', \"No local model at /tmp/models/local-model.gguf -- see README 'Tier 3 setup'.\")]"
   }
 ]
